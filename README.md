@@ -17,3 +17,5 @@ Equip: `gN` (canvieu-ho pel número del vostre equip)
 - [Calendari](pantalles/04-calendari.md)
 -->
 
+
+- [Enquestes de la junta](pantalles/12-enquestes.md)
