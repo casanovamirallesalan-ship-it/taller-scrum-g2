@@ -17,3 +17,5 @@ Equip: `gN` (canvieu-ho pel número del vostre equip)
 - [Calendari](pantalles/04-calendari.md)
 -->
 
+
+- [Perfil del músic](pantalles/10-perfil.md)
