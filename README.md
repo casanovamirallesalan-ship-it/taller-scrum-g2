@@ -1,3 +1,4 @@
+
 # Gesband · App del músic
 
 Prototip en Markdown de l'app mòbil de Gesband per als músics de la banda. Cada pantalla és un fitxer dins de `pantalles/`.
@@ -12,7 +13,7 @@ Equip: `gN` (canvieu-ho pel número del vostre equip)
 - Les ordres de Git, en `GUIA_RAPIDA.md`. Les històries per a copiar, en `BACKLOG.md`.
 
 ## Menú de pantalles
-
+- [Avisos de la junta](pantalles/02-avisos.md)
 <!-- Afegiu ací una línia per pantalla, per exemple:
 - [Calendari](pantalles/04-calendari.md)
 -->
