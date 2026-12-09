@@ -12,7 +12,7 @@ Equip: `gN` (canvieu-ho pel número del vostre equip)
 - Les ordres de Git, en `GUIA_RAPIDA.md`. Les històries per a copiar, en `BACKLOG.md`.
 
 ## Menú de pantalles
-
+- [Dies per a la pròxima actuació](pantalles/14-dias.md)
 <!-- Afegiu ací una línia per pantalla, per exemple:
 - [Calendari](pantalles/04-calendari.md)
 -->
