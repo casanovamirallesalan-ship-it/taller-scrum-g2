@@ -23,3 +23,5 @@ Equip: `gN` (canvieu-ho pel número del vostre equip)
 
 - [Enquestes de la junta](pantalles/12-enquestes.md)
 - [Perfil del músic](pantalles/10-perfil.md)
+
+- [Confirmar l’assistència](pantalles/08-assistencia.md)
